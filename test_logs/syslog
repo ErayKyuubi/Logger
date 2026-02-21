@@ -1,0 +1,14 @@
+Jan 26 09:00:01 server kernel: [12345.678901] ERROR: Device not found
+Jan 26 09:10:15 server systemd: Started User Manager for UID 1000.
+Jan 26 09:20:30 server kernel: [12346.123456] WARNING: Out of memory: Kill process 5678 (chrome) score 123 or sacrifice child
+Jan 26 09:30:45 server dbus[1234]: [system] Activating via systemd: service_name=org.freedesktop.Accounts busname=org.freedesktop.Accounts path=/org/freedesktop/Accounts interface=org.freedesktop.Accounts.Manager member=FindUserById
+Jan 26 10:00:00 server cron[5678]: (root) CMD (run-parts --report-only /etc/cron.hourly)
+Jan 26 10:15:22 server kernel: [ERROR] Segmentation fault at address 0xdeadbeef, ip 0x12345678
+Jan 26 10:20:10 server systemd: nginx.service: Main process exited, code=exited, status=1/FAILURE
+Jan 26 10:25:33 server kernel: [12347.999999] WARNING: High CPU temperature: 85°C
+Jan 26 10:30:45 server NetworkManager: error: failed to load plugin: libplugin_not_found.so
+Jan 26 10:35:20 server sudo: session closed for user root
+Jan 26 10:40:00 server kernel: [12348.111111] Segmentation fault in process httpd (pid 9876)
+Jan 26 10:40:10 server kernel: [12348.222222] ERROR: Core dumped at 0xdeadface
+Jan 26 10:40:20 server systemd: Failed to start nginx service, error code: 1
+Jan 26 10:40:30 server kernel: [12348.333333] WARNING: System approaching maximum memory limit

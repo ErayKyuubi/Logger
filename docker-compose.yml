@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  logger:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: logger-app
+    stdin_open: true
+    tty: true
+    volumes:
+      - /var/log:/var/log:ro
+      - ./reports:/root/reports
+      - ./config:/root/config
+    environment:
+      - LOG_CONFIG_PATH=/root/config/default_rules.yaml
+    command: ["./logger", "-config", "./config/default_rules.yaml"]
+    restart: unless-stopped
